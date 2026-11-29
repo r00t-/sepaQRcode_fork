@@ -1,13 +1,12 @@
 #!/bin/sh
-qrencode -o "$1.png" "BCD
+qrencode -t ANSI "BCD
 001
 1
 SCT
 
 $3
 $2
-EUR$4
+EUR$1
 
 
-$5
-" 
+$4"
